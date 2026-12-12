@@ -1,0 +1,7 @@
+# ADMIN & DEVELOPMENT NOTES
+- Repository initialized for Advanced Git and GitHub Practical Assignment.
+- Three parallel developer tracks:
+  1. Student Registration and Profile Management
+  2. Company and Job Posting Management
+  3. Placement Application and Eligibility Verification
+- All sample records use synthetic placeholder data.
