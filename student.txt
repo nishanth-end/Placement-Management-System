@@ -8,7 +8,7 @@ Registration_Status: OPEN
 Max_Applications_Per_Student: 8
 
 [ELIGIBILITY_CRITERIA]
-Minimum_CGPA: 2.00
+Minimum_CGPA: 7.00
 Max_Active_Backlogs: 0
 Mandatory_Attendance_Pct: 75
 Resume_Verification_Required: YES
