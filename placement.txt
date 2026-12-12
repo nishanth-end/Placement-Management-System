@@ -1,0 +1,12 @@
+# PLACEMENT APPLICATION & ELIGIBILITY VERIFICATION
+# Module: Placement Application and Eligibility Verification
+
+[APPLICATION_QUEUE]
+APP501 | Student: STU101 | Job: JOB01 | Applied_On: 2026-09-01 | Eligibility: VERIFIED | Stage: Online Assessment
+APP502 | Student: STU102 | Job: JOB01 | Applied_On: 2026-09-01 | Eligibility: VERIFIED | Stage: Technical Round 1
+APP503 | Student: STU104 | Job: JOB02 | Applied_On: 2026-09-02 | Eligibility: VERIFIED | Stage: Shortlisted
+
+[VERIFICATION_RULES]
+Check_CGPA_Threshold: ENABLED
+Check_Active_Backlogs: ENABLED
+Check_Branch_Match: ENABLED
