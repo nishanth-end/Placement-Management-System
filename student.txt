@@ -12,6 +12,8 @@ Minimum_CGPA: 7.00
 Max_Active_Backlogs: 0
 Mandatory_Attendance_Pct: 75
 Resume_Verification_Required: YES
+Profile_Email_Domain_Check: @college.edu
+Duplicate_USN_Check: ENFORCED
 
 [STUDENT_PROFILES]
 ID: STU101 | Name: Aarav Sharma | Branch: CSE | CGPA: 8.65 | Backlogs: 0 | Skills: Python, SQL, Git | Status: Eligible
@@ -19,3 +21,4 @@ ID: STU102 | Name: Priya Nair | Branch: ISE | CGPA: 7.90 | Backlogs: 0 | Skills:
 ID: STU103 | Name: Rohan Verma | Branch: ECE | CGPA: 6.20 | Backlogs: 2 | Skills: Embedded C, Verilog | Status: Pending Review
 ID: STU104 | Name: Meera Krishnan | Branch: AI&ML | CGPA: 9.10 | Backlogs: 0 | Skills: PyTorch, ML, FastAPI | Status: Eligible
 ID: STU105 | Name: Kabir Patel | Branch: CSE | CGPA: 8.20 | Backlogs: 0 | Skills: Go, Kubernetes | Status: Eligible
+ID: STU106 | Name: Ananya Rao | Branch: ISE | CGPA: 8.85 | Backlogs: 0 | Skills: React, Node.js, PostgreSQL | Status: Eligible
