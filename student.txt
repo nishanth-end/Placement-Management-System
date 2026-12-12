@@ -1,0 +1,20 @@
+# STUDENT REGISTRATION & PROFILE RECORDS
+# Module: Student Registration and Profile Management
+
+[REGISTRATION_SETTINGS]
+Academic_Year: 2026-2027
+Department_Scope: CSE, ISE, ECE, AI&ML
+Registration_Status: OPEN
+Max_Applications_Per_Student: 5
+
+[ELIGIBILITY_CRITERIA]
+Minimum_CGPA: 6.50
+Max_Active_Backlogs: 1
+Mandatory_Attendance_Pct: 75
+Resume_Verification_Required: YES
+
+[STUDENT_PROFILES]
+ID: STU101 | Name: Aarav Sharma | Branch: CSE | CGPA: 8.65 | Backlogs: 0 | Skills: Python, SQL, Git | Status: Eligible
+ID: STU102 | Name: Priya Nair | Branch: ISE | CGPA: 7.90 | Backlogs: 0 | Skills: Java, Spring, Docker | Status: Eligible
+ID: STU103 | Name: Rohan Verma | Branch: ECE | CGPA: 6.20 | Backlogs: 2 | Skills: Embedded C, Verilog | Status: Pending Review
+ID: STU104 | Name: Meera Krishnan | Branch: AI&ML | CGPA: 9.10 | Backlogs: 0 | Skills: PyTorch, ML, FastAPI | Status: Eligible
