@@ -1,0 +1,12 @@
+# PLACEMENT NOTIFICATION TEMPLATES
+# Module: Automated Student & Recruiter Alerts
+
+[EMAIL_ALERTS]
+Drive_Announcement: "New campus placement drive posted for {Company} ({Role}). Check eligibility and apply before {Deadline}."
+Shortlist_Alert: "Congratulations {Student_Name}! You are shortlisted for {Company} - {Stage} on {Date}."
+Offer_Confirmation: "Offer letter issued for {Student_Name} by {Company} (CTC: {CTC_LPA} LPA)."
+
+[NOTIFICATION_CHANNELS]
+Email_SMTP: ENABLED
+SMS_Gateway: STANDBY
+Campus_Portal_Push: ENABLED
