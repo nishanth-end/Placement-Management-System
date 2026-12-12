@@ -10,7 +10,7 @@ The Placement Management System (PMS) is a collaborative college campus recruitm
 
 ## Project Status
 Release Track: Student Registration & Profile Validation (Dev 1) + Company & Job Posting Workflow (Dev 2) Integrated
-Version Control Administrator: Nishanth GM
+Version Control Administrator: Nishanth GM (Placement Cell Lead)
 
 ## Remote Sync Note
 Updated via GitHub Web Editor to demonstrate remote fetch and local integration.
