@@ -5,7 +5,7 @@
 Academic_Year: 2026-2027
 Department_Scope: CSE, ISE, ECE, AI&ML
 Registration_Status: OPEN
-Max_Applications_Per_Student: 5
+Max_Applications_Per_Student: 8
 
 [ELIGIBILITY_CRITERIA]
 Minimum_CGPA: 7.00
@@ -18,3 +18,4 @@ ID: STU101 | Name: Aarav Sharma | Branch: CSE | CGPA: 8.65 | Backlogs: 0 | Skill
 ID: STU102 | Name: Priya Nair | Branch: ISE | CGPA: 7.90 | Backlogs: 0 | Skills: Java, Spring, Docker | Status: Eligible
 ID: STU103 | Name: Rohan Verma | Branch: ECE | CGPA: 6.20 | Backlogs: 2 | Skills: Embedded C, Verilog | Status: Pending Review
 ID: STU104 | Name: Meera Krishnan | Branch: AI&ML | CGPA: 9.10 | Backlogs: 0 | Skills: PyTorch, ML, FastAPI | Status: Eligible
+ID: STU105 | Name: Kabir Patel | Branch: CSE | CGPA: 8.20 | Backlogs: 0 | Skills: Go, Kubernetes | Status: Eligible
