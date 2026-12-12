@@ -12,6 +12,8 @@ Minimum_CGPA: 7.00
 Max_Active_Backlogs: 0
 Mandatory_Attendance_Pct: 75
 Resume_Verification_Required: YES
+Profile_Email_Domain_Check: @college.edu
+Duplicate_USN_Check: ENFORCED
 
 [STUDENT_PROFILES]
 ID: STU101 | Name: Aarav Sharma | Branch: CSE | CGPA: 8.65 | Backlogs: 0 | Skills: Python, SQL, Git | Status: Eligible
