@@ -10,3 +10,4 @@ APP503 | Student: STU104 | Job: JOB02 | Applied_On: 2026-09-02 | Eligibility: VE
 Check_CGPA_Threshold: ENABLED
 Check_Active_Backlogs: ENABLED
 Check_Branch_Match: ENABLED
+Interview_Slot_Conflict_Check: ENABLED
