@@ -6,3 +6,4 @@
   3. Placement Application and Eligibility Verification
 - All sample records use synthetic placeholder data.
 - Application Form Fix: Allow 2-decimal CGPA precision (e.g., 8.65) in student application form.
+- Release Readiness: Core modules verified for v1.0.0 milestone.
