@@ -9,5 +9,5 @@ The Placement Management System (PMS) is a collaborative college campus recruitm
 3. **Placement Application & Eligibility Verification (`placement.txt`)**: Manages student applications, interview schedules, and eligibility checks.
 
 ## Project Status
-Release Track: Student Registration & Profile Validation Module Integrated (Dev 1)
+Release Track: Student Registration & Profile Validation (Dev 1) + Company & Job Posting Workflow (Dev 2) Integrated
 Version Control Administrator: Nishanth GM
