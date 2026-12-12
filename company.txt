@@ -1,0 +1,12 @@
+# COMPANY & JOB POSTING RECORDS
+# Module: Company and Job Posting Management
+
+[RECRUITER_DIRECTORY]
+CMP201 | Company: CloudScale Systems | Tier: Dream | Location: Bengaluru | Drive_Date: 2026-09-15
+CMP202 | Company: FinEdge Analytics | Tier: Core | Location: Hyderabad | Drive_Date: 2026-09-22
+CMP203 | Company: Vertex Robotics | Tier: Core | Location: Pune | Drive_Date: 2026-10-05
+
+[JOB_POSTINGS]
+JOB01 | CMP201 | Role: Software Development Engineer | CTC_LPA: 18.0 | Min_CGPA: 7.5 | Branches: CSE, ISE, AI&ML
+JOB02 | CMP202 | Role: Data Analyst | CTC_LPA: 11.5 | Min_CGPA: 7.0 | Branches: CSE, ISE, AI&ML, ECE
+JOB03 | CMP203 | Role: Firmware Engineer | CTC_LPA: 10.0 | Min_CGPA: 6.5 | Branches: ECE, CSE
