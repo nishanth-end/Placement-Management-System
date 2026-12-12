@@ -11,3 +11,8 @@ CMP204 | Company: NovaCloud AI | Tier: Super-Dream | Location: Bengaluru | Drive
 JOB01 | CMP201 | Role: Software Development Engineer | CTC_LPA: 18.0 | Min_CGPA: 7.5 | Branches: CSE, ISE, AI&ML
 JOB02 | CMP202 | Role: Data Analyst | CTC_LPA: 11.5 | Min_CGPA: 7.0 | Branches: CSE, ISE, AI&ML, ECE
 JOB03 | CMP203 | Role: Firmware Engineer | CTC_LPA: 10.0 | Min_CGPA: 6.5 | Branches: ECE, CSE
+JOB04 | CMP204 | Role: ML Platform Engineer | CTC_LPA: 24.0 | Min_CGPA: 8.0 | Branches: CSE, AI&ML, ISE
+
+[POSTING_WORKFLOW]
+Approval_Required: Placement_Cell_Admin
+Auto_Close_On_Drive_Date: ENABLED
