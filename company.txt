@@ -16,3 +16,4 @@ JOB04 | CMP204 | Role: ML Platform Engineer | CTC_LPA: 24.0 | Min_CGPA: 8.0 | Br
 [POSTING_WORKFLOW]
 Approval_Required: Placement_Cell_Admin
 Auto_Close_On_Drive_Date: ENABLED
+Pre_Placement_Talk_Mandatory: YES
